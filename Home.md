@@ -12,14 +12,14 @@ The goal of this project is to design a hardware controller and software interfa
 
 Links
 =========
-[Original Proposal of Capstone to ECE] (https://github.com/chelseathroop/UUVCapstone/blob/master/ProposalToPSU.pdf)
+- [Original Proposal of Capstone to ECE] (https://github.com/chelseathroop/UUVCapstone/blob/master/ProposalToPSU.pdf)
 
 Weekly Progress Reports
 =======
-[Chelsea Throop Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Chelsea-Throop-Weekly-Progress-Report)
-[Saida Akhter Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Saida-Akhter-Weekly-Progress-Report)
-[Phu Nguyen Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Phu-Nguyen-Weekly-Progress-Report)
-[Trevor Conant Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Trevor-Conant-Weekly-Progress-Report)
+- [Chelsea Throop Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Chelsea-Throop-Weekly-Progress-Report)
+- [Saida Akhter Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Saida-Akhter-Weekly-Progress-Report)
+- [Phu Nguyen Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Phu-Nguyen-Weekly-Progress-Report)
+- [Trevor Conant Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Trevor-Conant-Weekly-Progress-Report)
 
 
 

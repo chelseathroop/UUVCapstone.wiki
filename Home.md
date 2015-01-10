@@ -12,6 +12,7 @@ The goal of this project is to design a hardware controller and software interfa
 
 Links
 =========
+[Original Proposal of Capstone to ECE] (https://github.com/chelseathroop/UUVCapstone/blob/master/ProposalToPSU.pdf)
 
 Weekly Progress Reports
 =======

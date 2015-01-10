@@ -4,8 +4,8 @@ The goal of this project is to design a hardware controller and software interfa
 
 **Team Members:**
 
-- Saida Akhter
 - Chelsea Throop
+- Saida Akhter
 - Phu Nguyen
 - Trevor Conant
 
@@ -16,3 +16,10 @@ Links
 
 Weekly Progress Reports
 =======
+[Chelsea Throop Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Chelsea-Throop-Weekly-Progress-Report)
+[Saida Akhter Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Saida-Akhter-Weekly-Progress-Report)
+[Phu Nguyen Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Phu-Nguyen-Weekly-Progress-Report)
+[Trevor Conant Weekly Progress Report] (https://github.com/chelseathroop/UUVCapstone/wiki/Trevor-Conant-Weekly-Progress-Report)
+
+
+

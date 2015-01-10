@@ -1,4 +1,4 @@
-UUV Acoustic Recording
+UUV Acoustic Recording Device
 =========
 The goal of this project is to design a hardware controller and software interface that works along side the data recorder to improve the feature-set and usability.
 

@@ -3,7 +3,7 @@ Week ending 1/11/15
 ###### **Completed Tasks:**
 
 
-1. Attended group meeting on 01/09/2015
+1. Attended group meeting on Friday 01/09/2015
 2. Researched on low power microcontroller and proposed Atmega328p during group meeting 
 
 

@@ -13,3 +13,4 @@ Week ending 1/11/15
 1. Research on TASCAM
 2. Prepare for next group meeting on Wednesday
 3. Research on RTC chip
+4. Work on proposal

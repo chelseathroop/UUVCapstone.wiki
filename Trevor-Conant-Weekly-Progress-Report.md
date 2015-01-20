@@ -29,3 +29,4 @@ hard disk drive
 * Support for 4-bit and 8-bit CE-ATA hard disk drives  
 
 Select appropriate IC for switching between SD cards(due by 11/21 meeting)
+* Most SD card MUXs I've found so far only support 2 additional cards, may be necessary to use a combination of devices. 

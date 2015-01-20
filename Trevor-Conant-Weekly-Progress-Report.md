@@ -24,7 +24,7 @@ Determine SD host controller used by TASCAM:
 * Tascam DSP has onboard removable storage interface(RSI) that:
 * Support for a single MMC, SD memory, SDIO card or CEATA
 hard disk drive
-* Support for 1-bit and 4-bit SD modes
+* Support for 1-bit and 4-bit SD modes(need to determine which mode is used on TASCAM)
 * Support for 1-bit, 4-bit and 8-bit MMC modes
 * Support for 4-bit and 8-bit CE-ATA hard disk drives  
 

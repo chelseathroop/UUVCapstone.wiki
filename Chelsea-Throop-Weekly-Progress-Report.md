@@ -1,3 +1,16 @@
+Week ending 1/18/15
+========
+###### **Completed Tasks:**
+- Attended meeting, reviewed project proposal
+- Set up initial tasks to begin
+
+
+###### **Tasks for Next Week:**
+- Work on TASCAm button interface
+- Begin work on proposal powerpoint for Sponser meeting
+
+
+
 Week ending 1/11/15
 ========
 ###### **Completed Tasks:**

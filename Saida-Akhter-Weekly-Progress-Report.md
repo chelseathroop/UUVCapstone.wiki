@@ -6,17 +6,17 @@ Week ending 1/23/15
 1. Did research on RTC chip.
 2. Selected PCF2127. ISL 12802 and DS3231. Among them PCF2127 has:
 
-a. Feasibility of communicating with the MCU
+   a. Feasibility of communicating with the MCU
 
-b. Power Consumption
+   b. Power Consumption
 
-c. Accuracy
+   c. Accuracy
 
-d. Temperature compensated
+   d. Temperature compensated
 
-e. Operating range
+   e. Operating range
 
-f. User friendly
+   f. User friendly
 
 
 ###### **Tasks for Next Week:**
@@ -38,30 +38,30 @@ Week ending 1/18/15
 2. Did research on MCU. Selected 8 bit PIC MCU and Atmega328p.
 
 PIC Microcontroller features:
-a. Extreme Low Power
+   a. Extreme Low Power
 
-b. Lowest power sleep modes 
+   b. Lowest power sleep modes 
 
-c. with flexible wake-up sources
+   c. with flexible wake-up sources
 
-d. Active currents down to 35 uA/MHz
+   d. Active currents down to 35 uA/MHz
 
-e. Sleep current as low 
-    as 20nA
+   e. Sleep current as low 
+      as 20nA
 
-f. Battery lifetime ≥ 20 years
+   f. Battery lifetime ≥ 20 years
 
-g. Operation down to 
-   1.8V
+   g. Operation down to 
+      1.8V
 
-h. Single cell operation
+   h. Single cell operation
 
-i. Special low power 
-   BOR, WDT, RTC
+   i. Special low power 
+      BOR, WDT, RTC
 
 Atmega328p features:
 
-Pico power
+   a. Pico power
 
 ###### **Tasks for Next Week:**
 

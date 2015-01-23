@@ -38,26 +38,27 @@ Week ending 1/18/15
 2. Did research on MCU. Selected 8 bit PIC MCU and Atmega328p.
 
 PIC Microcontroller features:
-   a. Extreme Low Power
 
-   b. Lowest power sleep modes 
+    a. Extreme Low Power
 
-   c. with flexible wake-up sources
+    b. Lowest power sleep modes 
 
-   d. Active currents down to 35 uA/MHz
+    c. with flexible wake-up sources
 
-   e. Sleep current as low 
-      as 20nA
+    d. Active currents down to 35 uA/MHz
 
-   f. Battery lifetime ≥ 20 years
+    e. Sleep current as low 
+       as 20nA
 
-   g. Operation down to 
-      1.8V
+    f. Battery lifetime ≥ 20 years
 
-   h. Single cell operation
+    g. Operation down to 
+       1.8V
 
-   i. Special low power 
-      BOR, WDT, RTC
+    h. Single cell operation
+
+    i. Special low power 
+       BOR, WDT, RTC
 
 Atmega328p features:
 

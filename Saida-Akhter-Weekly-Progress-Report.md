@@ -1,9 +1,42 @@
+Week ending 1/23/15
+===========
+###### **Completed Tasks:**
+
+
+1. Did research on RTC chip.
+2. Selected PCF2127. ISL 12802 and DS3231.Among them PCF2127 has:
+
+a. Feasibility of communicating with the MCU
+
+b. Power Consumption
+
+c. Accuracy
+
+d. Temperature compensated
+
+e. Operating range
+
+f. User friendly
+
+
+###### **Tasks for Next Week:**
+
+1. work on RTC interrupt
+2. work on proposal powerpoint.
+
+
+
+
+
+
+
 Week ending 1/18/15
 ===========
 ###### **Completed Tasks:**
 
 1. Attended meeting.
 2. Did research on MCU. Selected 8 bit PIC MCU and Atmega328p.
+
 PIC Microcontroller features:
 a. Extreme Low Power
 
@@ -27,6 +60,7 @@ i. Special low power
    BOR, WDT, RTC
 
 Atmega328p features:
+
 Pico power
 
 ###### **Tasks for Next Week:**

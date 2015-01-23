@@ -4,7 +4,7 @@ Week ending 1/23/15
 
 
 1. Did research on RTC chip.
-2. Selected PCF2127. ISL 12802 and DS3231.Among them PCF2127 has:
+2. Selected PCF2127. ISL 12802 and DS3231. Among them PCF2127 has:
 
 a. Feasibility of communicating with the MCU
 

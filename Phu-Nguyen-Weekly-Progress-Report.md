@@ -1,3 +1,19 @@
+Week ending 1/25/15
+========
+###### **Completed Tasks:**
+- Completed the draft of high level algorithm for software
+- Completed the Software presentation slides
+- Researched on the possibility to convert the Matlab code and Matlab GUI to stand alone executable file.
+- Worked with the team to complete the proposal
+  
+ 
+###### **Tasks for Next Week:**
+
+- Work on detail algorithm for user's interface (need input from hardware design)
+- Start studying the MCU datasheet.
+
+=======
+
 Week ending 1/18/15
 ========
 ###### **Completed Tasks:**

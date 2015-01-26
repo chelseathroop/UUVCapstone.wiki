@@ -9,6 +9,8 @@ Week ending 1/25/15
  
 ###### **Tasks for Next Week:**
 
+- Present the proposal to sponsor 
+- Work on the feedback from sponsor
 - Work on detail algorithm for user's interface (need input from hardware design)
 - Start studying the MCU datasheet.
 

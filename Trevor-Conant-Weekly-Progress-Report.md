@@ -1,14 +1,18 @@
-Week ending 1/11/15
+Week ending 1/25/15
 ========
 ###### **Completed Tasks:** 
 
-Communicated with group.  
-Getting familiar with github, testing via WPR post.  
+Selected Fairchild FSSD06 for SD card multiplexer.  
+Determined appropriate MUX circuit layout.  
+MUX power point slide.  
 
 ###### **Tasks for Next Week:**
 
-TBD
-
+Present proposal(1/26).  
+Create component library for FSSD06 in EagleCAD.  
+Layout MUX circuit schematic in EagleCAD.  
+Assemble parts order for team and send to Dr. Siderius.  
+Develop breakout board in EPL for MUX to begin testing. 
 
 Week ending 1/18/15
 ========
@@ -30,3 +34,15 @@ hard disk drive
 
 Select appropriate IC for switching between SD cards(due by 11/21 meeting)
 * Most SD card MUXs I've found so far only support 2 additional cards, may be necessary to use a combination of devices. 
+
+
+Week ending 1/11/15
+========
+###### **Completed Tasks:** 
+
+Communicated with group.  
+Getting familiar with github, testing via WPR post.  
+
+###### **Tasks for Next Week:**
+
+TBD

@@ -1,3 +1,15 @@
+Week ending 1/25/15
+========
+###### **Completed Tasks:**
+- Worked on TASCAM in lab, working on powering on device without batteries in place
+- Rough draft of project proposal.. made changes per meeting Friday
+- Began researching python for use in GUIs, started learning basic syntax
+
+###### **Tasks for Next Week:**
+- Present proposal to sponsor
+- begin testing button signals on TASCAM for connector
+
+
 Week ending 1/18/15
 ========
 ###### **Completed Tasks:**

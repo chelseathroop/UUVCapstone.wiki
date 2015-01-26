@@ -9,10 +9,10 @@ MUX power point slide.
 ###### **Tasks for Next Week:**
 
 Present proposal(1/26).  
+Assemble parts order for team and send to Dr. Siderius.  
 Create component library for FSSD06 in EagleCAD.  
 Layout MUX circuit schematic in EagleCAD.  
-Assemble parts order for team and send to Dr. Siderius.  
-Develop breakout board in EPL for MUX to begin testing. 
+CNC breakout board in EPL for MUX to begin testing. 
 
 Week ending 1/18/15
 ========

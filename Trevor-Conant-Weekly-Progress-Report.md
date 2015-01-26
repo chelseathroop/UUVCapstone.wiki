@@ -12,7 +12,7 @@ Present proposal(1/26).
 Assemble parts order for team and send to Dr. Siderius.  
 Create component library for FSSD06 in EagleCAD.  
 Layout MUX circuit schematic in EagleCAD.  
-CNC breakout board in EPL for MUX to begin testing(Pending parts order status).  
+CNC breakout board in EPL for MUX to begin testing(pending parts order status).  
 Power budget?  
 
 Week ending 1/18/15

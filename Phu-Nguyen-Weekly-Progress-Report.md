@@ -1,3 +1,24 @@
+
+Week ending 2/01/15
+========
+###### **Completed Tasks:**
+- PIC microcontroller datasheet study : in progress
+- Have Python installed, started studying the Python syntax and algorithm. 
+- Worked on the interface detailed algorithm. 
+
+###### **Tasks for Next Week:**
+
+-  Finalize the detail algorithm for user's interface need input from hardware design to confirm the interface's functionalities: existing input algorithm, how the buttons and input mechanism works?  
+-  Research and  make a decision on what programming language to use to interface: pro and con.
+-  Create the  modules for user's interface and test. Write the first script for programming schedule 
+  
+
+###### ** Issues**
+
+
+
+==============
+
 Week ending 1/25/15
 ========
 ###### **Completed Tasks:**

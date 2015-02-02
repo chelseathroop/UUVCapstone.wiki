@@ -1,3 +1,19 @@
+Week ending 2/1/15
+========
+###### **Completed Tasks:** 
+
+Sent partial list of parts needed to be ordered.  
+Completed EagleCAD component library for FSSD06, MLP-24 package.  
+Power budget(for PIC processor based board only)--may need updating as project progresses.  
+
+###### **Tasks for Next Week:**
+  
+Order uSD SMD sockets(forgot it last week), anything else?
+Select and order debugger for PIC MCU, need input from Saida and Phu(will send email). 
+Layout MUX circuit schematic in EagleCAD.  
+CNC breakout board in EPL for MUX to begin testing(pending parts order status).   
+Possibly other tasks, will update in next couple days. 
+
 Week ending 1/25/15
 ========
 ###### **Completed Tasks:** 

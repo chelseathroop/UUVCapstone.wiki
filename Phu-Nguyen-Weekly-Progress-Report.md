@@ -2,6 +2,7 @@
 Week ending 2/01/15
 ========
 ###### **Completed Tasks:**
+- Completed the presentation to sponsor
 - PIC microcontroller datasheet study : in progress
 - Have Python installed, started studying the Python syntax and algorithm. 
 - Worked on the interface detailed algorithm. 

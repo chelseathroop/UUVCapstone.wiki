@@ -9,10 +9,10 @@ Power budget(for PIC processor based board only)--may need updating as project p
 ###### **Tasks for Next Week:**
   
 Order uSD SMD sockets(forgot it last week), anything else?
-Select and order debugger for PIC MCU, need input from Saida and Phu(will send email). 
+Select and order debugger for PIC MCU, need input from Saida and Phu(will send email).  
 Layout MUX circuit schematic in EagleCAD.  
 CNC breakout board in EPL for MUX to begin testing(pending parts order status).   
-Possibly other tasks, will update in next couple days. 
+Possibly other tasks, will update in next couple days.  
 
 Week ending 1/25/15
 ========

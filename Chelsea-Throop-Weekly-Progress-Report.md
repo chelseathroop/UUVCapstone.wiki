@@ -3,7 +3,7 @@ Week ending 2/1/15
 ###### **Completed Tasks:**
 - Electrically simulated button press on Tascam 
 - Started GUI code
-*began learning python
+* began learning python
 - Acquired schematic of Tascam
 
 ###### **Tasks for Next Week:**

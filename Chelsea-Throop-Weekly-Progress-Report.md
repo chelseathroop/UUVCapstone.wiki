@@ -1,3 +1,17 @@
+Week ending 2/1/15
+========
+###### **Completed Tasks:**
+-Electrically simulated button press on Tascam 
+-Started GUI code
+*began learning python
+-acquired schematic of Tascam
+
+###### **Tasks for Next Week:**
+- Test output signals from SD card interface
+- Begin building prototype connector
+- Continue work on initial GUI
+
+
 Week ending 1/25/15
 ========
 ###### **Completed Tasks:**

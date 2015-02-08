@@ -1,3 +1,25 @@
+Week ending 2/1/15
+===========
+###### **Completed Tasks:**
+
+
+1. Studied RTC datasheet. 
+2. Studied Atmega 328p datasheet
+3. Completed presentation
+
+
+###### **Tasks for Next Week:**
+
+
+1. Nothing progress.
+2. I am not capable to do these stuff.
+3. 
+
+
+
+
+
+
 Week ending 1/25/15
 ===========
 ###### **Completed Tasks:**

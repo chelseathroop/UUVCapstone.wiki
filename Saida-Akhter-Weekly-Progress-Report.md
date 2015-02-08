@@ -5,6 +5,7 @@ Week ending 2/1/15
 
 1. Studied RTC datasheet. 
 2. Studied Atmega 328p datasheet.
+4. Started programming for RTC and MCU communication.
 3. Completed presentation
 
 

@@ -4,16 +4,16 @@ Week ending 2/1/15
 
 
 1. Studied RTC datasheet. 
-2. Studied Atmega 328p datasheet
+2. Studied Atmega 328p datasheet.
 3. Completed presentation
 
 
 ###### **Tasks for Next Week:**
 
 
-1. Nothing progress.
-2. I am not capable to do these stuff.
-3. 
+1. Start working with RTC
+2. Need to understand what I have to do for Button Drivers
+3. Need more explanation for visualize full picture on Button Drivers 
 
 
 

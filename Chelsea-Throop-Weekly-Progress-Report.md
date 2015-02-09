@@ -1,3 +1,17 @@
+Week ending 2/8/15
+========
+###### **Completed Tasks:**
+- Soldered mod wires to 9 button pads and tested electrical interface
+- Determined pull-up resistors for each SD card line needed for interface
+- Continued work on pre-mission GUI interface
+
+###### **Tasks for Next Week:**
+- Solder mod wires to remaining two buttons and to SD card lines
+- Complete TASCAM interface connector
+- Review connector with team and demonstrate how it is used for others that need to interface with it
+- Continue work on pre-lab GUI
+
+
 Week ending 2/1/15
 ========
 ###### **Completed Tasks:**

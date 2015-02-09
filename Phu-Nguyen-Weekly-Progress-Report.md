@@ -1,3 +1,20 @@
+Week ending 02/08/15
+
+###### **Completed Tasks:**
+
+- Studied different software written in Matlab for acoustic signal processing
+-  Began studying the signal processing algorithm in Python
+- Developed the detailed requirements for post-mission software module
+
+###### **Tasks for Next Week:**
+
+-Develop the detailed algorithm for post-mission
+-Start write the code for individual blocks (functions) of post-mission module
+-Keep studying  the app written in Matlab and the programming algorithm in Python for : GUI and signal processing.
+
+
+
+=========
 
 Week ending 2/01/15
 ========

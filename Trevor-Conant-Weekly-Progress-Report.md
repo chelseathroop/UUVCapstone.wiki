@@ -1,3 +1,16 @@
+Week ending 2/8/15
+========
+###### **Completed Tasks:** 
+
+Worked on MUX schematic and associated component libraries.  
+Ordered uSD sockets, but may need to revise pending current order status(original selected component has very poorly detailed datasheet, making EagleCAD library difficult to write and there are no pre-existing libraries for it that I am able to find).  
+
+###### **Tasks for Next Week:**
+  
+Finish MUX schematic and either cut out in EPL or send to oshpark.  
+More TBD, will update by Tuesday night.  
+
+
 Week ending 2/1/15
 ========
 ###### **Completed Tasks:** 

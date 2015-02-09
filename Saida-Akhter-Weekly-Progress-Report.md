@@ -12,7 +12,7 @@ Week ending 2/1/15
 ###### **Tasks for Next Week:**
 
 
-1. Start working with RTC
+1. More working with RTC
 2. Need to understand what I have to do for Button Drivers
 3. Need more explanation for visualize full picture on Button Drivers 
 

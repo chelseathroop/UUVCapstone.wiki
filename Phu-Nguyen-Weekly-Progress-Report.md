@@ -8,9 +8,9 @@ Week ending 02/08/15
 
 ###### **Tasks for Next Week:**
 
--Develop the detailed algorithm for post-mission
--Start write the code for individual blocks (functions) of post-mission module
--Keep studying  the app written in Matlab and the programming algorithm in Python for : GUI and signal processing.
+- Develop the detailed algorithm for post-mission
+- Start write the code for individual blocks (functions) of post-mission module
+- Keep studying  the app written in Matlab and the programming algorithm in Python for : GUI and signal processing.
 
 
 

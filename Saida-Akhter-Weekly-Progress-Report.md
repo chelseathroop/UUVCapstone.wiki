@@ -2,8 +2,8 @@ Week ending 2/8/15
 ===========
 ###### **Completed Tasks:**
 
-1. Still working on RTC
-2. 
+1. Determined pull-up resistors for SDA and SCL
+2. Continued work on RTC
 
 
 ###### **Tasks for Next Week:**

@@ -1,3 +1,20 @@
+Week ending 2/8/15
+===========
+###### **Completed Tasks:**
+
+1. Still working on RTC
+2. 
+
+
+###### **Tasks for Next Week:**
+
+
+1. More working with RTC
+2. Need to understand what I have to do for Button Drivers
+3. Need more explanation for visualize full picture on Button Drivers 
+
+
+
 Week ending 2/1/15
 ===========
 ###### **Completed Tasks:**

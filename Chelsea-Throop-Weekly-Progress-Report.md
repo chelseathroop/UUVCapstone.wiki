@@ -1,6 +1,21 @@
 Week ending 2/8/15
 ========
 ###### **Completed Tasks:**
+- Continued work on GUI
+- Laid out next steps for connector
+- Met with team to review next steps after connector is finished
+
+###### **Tasks for Next Week:**
+- Complete first connector for TASCAM
+- Begin/complete second connector
+- Review connector with Trevor
+- Begin work with Saida on coding button sequence and pull-down network
+- Continue work on python pre-mission gui
+
+
+Week ending 2/8/15
+========
+###### **Completed Tasks:**
 - Soldered mod wires to 9 button pads and tested electrical interface
 - Determined pull-up resistors for each SD card line needed for interface
 - Continued work on pre-mission GUI interface

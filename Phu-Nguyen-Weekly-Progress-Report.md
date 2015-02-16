@@ -1,3 +1,15 @@
+Week ending 02/15/15
+
+###### **Completed Tasks:**
+- Studied the Matlab and Python examples for signal processing.
+- Worked on the algorithm
+- Built preliminary GUI in Matlab
+ 
+#####** Tasks for next week:**
+
+- Keep working on Matlab GUI and studying the Python.
+- Complete the algorithm
+-
 Week ending 02/08/15
 
 ###### **Completed Tasks:**

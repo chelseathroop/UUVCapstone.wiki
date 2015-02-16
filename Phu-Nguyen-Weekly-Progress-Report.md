@@ -5,7 +5,7 @@ Week ending 02/15/15
 - Worked on the algorithm
 - Built preliminary GUI in Matlab
  
-#####** Tasks for next week:**
+###### **Tasks for next week:**
 
 - Keep working on Matlab GUI and studying the Python.
 - Complete the algorithm

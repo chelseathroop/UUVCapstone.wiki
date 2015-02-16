@@ -9,7 +9,7 @@ Week ending 02/15/15
 
 - Keep working on Matlab GUI and studying the Python.
 - Complete the algorithm
--
+
 Week ending 02/08/15
 
 ###### **Completed Tasks:**

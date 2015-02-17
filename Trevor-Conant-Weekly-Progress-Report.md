@@ -1,3 +1,16 @@
+Week ending 2/15/15
+========
+###### **Completed Tasks:** 
+
+Received MUX and uSD sockets.  
+Discovered prototype mux board can't be built in EPL, need to send to oshpark.  
+Mostly finished schematic and board files.  
+
+###### **Tasks for Next Week:**
+  
+Want to get someone else to look over MUX schematic and board layout for any suggestions/additions before sending out.  
+Find something else to work on while waiting on MUX board to be made and come back.  
+
 Week ending 2/8/15
 ========
 ###### **Completed Tasks:** 

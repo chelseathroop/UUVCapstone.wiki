@@ -1,3 +1,19 @@
+Week ending 2/15/15
+===========
+###### **Completed Tasks:**
+
+1. Completed basic schematic for RTC.
+2. Completed the initialization of the RTC registers (Time, Date registers, setting up the registers for creating alarm/ interrupt all modes- second, minute, hour, day, week day interrupts and watchdog timer interrupts.)
+3. Completed basic code for button service.
+
+
+###### **Tasks for Next Week:**
+
+1. Continue work on RTC
+2. Continue work on MCU
+3. Need help to work on rest of the RTC part code.
+
+
 Week ending 2/8/15
 ===========
 ###### **Completed Tasks:**

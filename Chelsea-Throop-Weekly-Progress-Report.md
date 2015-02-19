@@ -1,4 +1,4 @@
-Week ending 2/8/15
+Week ending 2/15/15
 ========
 ###### **Completed Tasks:**
 - Continued work on GUI

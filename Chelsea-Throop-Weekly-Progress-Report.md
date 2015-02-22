@@ -1,3 +1,14 @@
+Week ending 2/22/15
+========
+###### **Completed Tasks:**
+- Determined approach to data lines for SD card socket
+- Practiced soldering to output pads
+- Reviewed overall algorithm for output of pre-mission GUI
+
+###### **Tasks for Next Week:**
+- Complete first connector prototype
+- Complete mapping sequence of buttons for recording/ changing sample rate
+
 Week ending 2/15/15
 ========
 ###### **Completed Tasks:**

@@ -1,3 +1,19 @@
+Week ending 02/22/15
+
+###### **Completed Tasks:**
+
+- Created the software execution diagram for pre mission and in-mission parts
+- Completed the High level algorithm revision R 1.1 for pre-mission and in-mission parts.
+- Kept working on the post mission software.
+
+###### **Tasks for next week:**
+- Get inputs from team to finalize the software diagram and detailed algorithm
+- Determine which part of in-mission software need to develop and start coding ( detailed algorithm first)
+- Post-mission : work on play back the file from storage in Matlab.
+- Keep studying Python
+
+###### **Request:**
+- Need feedback on algorithm and software diagram
 ========
 Week ending 02/15/15
 ========

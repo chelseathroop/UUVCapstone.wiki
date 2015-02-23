@@ -1,3 +1,21 @@
+Week ending 2/22/15
+===========
+###### **Completed Tasks:**
+
+1. Reviewed Software block diagram and Algorithm. Raised question on total working time.
+2. Prepared another email for pre-mission and in-mission.
+3. Uploaded TWI_Master.c and Twi_Master.h in the Github.
+4. Created formula for Schedule in Excel.
+
+
+###### **Tasks for Next Week:**
+1. Work on RTC code after receiving schedule
+2. Work on code for MCU button service 
+
+
+
+
+
 Week ending 2/15/15
 ===========
 ###### **Completed Tasks:**

@@ -1,3 +1,8 @@
+Week ending 2/22/15
+========
+###### I apologize for the delay a second week in a row getting this up, was on the road all weekend and just got back 2am Monday.  Will update WPR for 2/22/15 later Monday evening. Thanks.
+
+
 Week ending 2/15/15
 ========
 ###### **Completed Tasks:** 

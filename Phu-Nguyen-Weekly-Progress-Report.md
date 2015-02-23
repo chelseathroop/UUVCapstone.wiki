@@ -13,8 +13,8 @@ Week ending 02/22/15
 - Keep studying Python
 
 ###### **Request:**
--Need feedback on algorithm and software diagram
-======
+- Need feedback on algorithm and software diagram
+
 ========
 Week ending 02/15/15
 ========

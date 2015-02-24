@@ -2,6 +2,14 @@ Week ending 2/22/15
 ========
 ###### I apologize for the delay a second week in a row getting this up, was on the road all weekend and just got back 2am Monday.  Will update WPR for 2/22/15 later Monday evening. Thanks.
 
+###### **Completed Tasks:** 
+
+Updated uSD schematic/board file with pull-up resistors.  Board layout was kind of a pain, should be ready for oshpark but going to seek input from Eric before sending off, really don't want to get anything wrong on this.  
+
+###### **Tasks for Next Week:**
+  
+Attempt cutting out mux board in EPL while waiting on oshpark.  
+Thinking about getting started on overall schematic/board layout in EagleCAD for all components in project.  
 
 Week ending 2/15/15
 ========

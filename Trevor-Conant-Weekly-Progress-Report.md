@@ -18,6 +18,7 @@ Week ending 2/15/15
 Received MUX and uSD sockets.  
 Discovered prototype mux board can't be built in EPL, need to send to oshpark.  
 Mostly finished schematic and board files.  
+Fab breakout boards for RTC and single uSD socket.  
 
 ###### **Tasks for Next Week:**
   

@@ -10,6 +10,7 @@ Updated uSD schematic/board file with pull-up resistors.  Board layout was kind 
   
 Attempt cutting out mux board in EPL while waiting on oshpark.  
 Thinking about getting started on overall schematic/board layout in EagleCAD for all components in project.  
+Fab breakout boards for RTC and single uSD socket.  
 
 Week ending 2/15/15
 ========
@@ -18,7 +19,6 @@ Week ending 2/15/15
 Received MUX and uSD sockets.  
 Discovered prototype mux board can't be built in EPL, need to send to oshpark.  
 Mostly finished schematic and board files.  
-Fab breakout boards for RTC and single uSD socket.  
 
 ###### **Tasks for Next Week:**
   

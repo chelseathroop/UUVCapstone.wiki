@@ -1,3 +1,15 @@
+Week ending 3/15/15
+========
+###### **Completed Tasks:** 
+
+Sent MUX board off to OSH Park to be fabbed, expected shipping date 3/11 or sooner.  
+Made uSD socket breakout board in EPL, to be finished following week.  
+
+###### **Tasks for Next Week:**
+
+Assemble RTC breakout board 1pm 3/4 so Saida can begin testing.  
+Finish uSD socket breakout board for Chelsea.  
+
 Week ending 2/22/15
 ========
 ###### I apologize for the delay a second week in a row getting this up, was on the road all weekend and just got back 2am Monday.  Will update WPR for 2/22/15 later Monday evening. Thanks.

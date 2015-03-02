@@ -1,5 +1,6 @@
+========
 Week ending 03/01/2015
-
+========
 ###### **Completed Tasks:**
 
 - created the preliminary circuit diagram for MCU and RTC interface
@@ -17,7 +18,7 @@ Week ending 03/01/2015
 =======
 
 Week ending 02/22/15
-
+=======
 ###### **Completed Tasks:**
 
 - Created the software execution diagram for pre mission and in-mission parts

@@ -1,3 +1,21 @@
+Week ending 03/01/2015
+
+###### **Completed Tasks:**
+
+- created the preliminary circuit diagram for MCU and RTC interface
+- worked on the post mission software
+- Posted the MCU & RTC diagram and first draft of post-mission on GH.
+
+###### **Tasks for next week:**
+
+- work on revision of RTC-MCU interface circuit. 
+- Keep working on post-mission software
+
+###### **note:**
+- please give a comment on post-mission and circuit diagram
+  
+
+
 Week ending 02/22/15
 
 ###### **Completed Tasks:**

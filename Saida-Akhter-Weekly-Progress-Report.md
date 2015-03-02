@@ -1,3 +1,22 @@
+Week ending 3/01/15
+===========
+###### **Completed Tasks:**
+
+1. Completed File size calculation and uploaded in the Github.
+2. Completed MCU_RTC High Level algorithm and uploaded in the Github.
+3. Finished Button Controller.h will upload end of this week.
+
+
+###### **Tasks for Next Week:**
+
+1. Complete full code RTC_MCU
+2. Complete most part of BUTTON Code then rest will work PHu with Chelsea.
+3. Learn and finish how to RTC put on the Breakout Board with the help of Trevor
+
+
+
+
+
 Week ending 2/22/15
 ===========
 ###### **Completed Tasks:**

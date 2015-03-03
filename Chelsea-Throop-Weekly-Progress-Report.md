@@ -1,3 +1,16 @@
+Week ending 3/1/15
+========
+###### **Completed Tasks:**
+- Completed first connector prototype
+- Completed Mapping sequence for buttons
+
+###### **Tasks for Next Week:**
+- fully test connector
+- Review connector with trevor and saida
+- Review pull down network for MCU button simulation
+- continue work on pre mission GUI
+
+
 Week ending 2/22/15
 ========
 ###### **Completed Tasks:**

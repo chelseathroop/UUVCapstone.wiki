@@ -1,3 +1,15 @@
+Week ending 3/8/15
+========
+###### **Completed Tasks:**
+- Tested buttons for completed connector
+- Determined pull down network for output of MCU
+
+
+###### **Tasks for Next Week:**
+- Test SD card portion of connector with trevor
+- Begin building second connector
+- Work on Python code for outputting text file
+
 Week ending 3/1/15
 ========
 ###### **Completed Tasks:**

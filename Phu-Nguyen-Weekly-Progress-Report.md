@@ -1,3 +1,21 @@
+
+========
+Week ending 03/08/2015
+========
+###### **Completed Tasks:**
+
+- worked on the post mission software : the filter and window selection through GUI and spectrogram plots.
+- Studied the AT328 interrupt detection and GPIO trigger procedure : get ready for Button trigger code.
+  
+###### **Tasks for next week:**
+
+- work on revision of RTC-MCU interface circuit upon receiving the information about how output pin will be 
+  defined. 
+- Keep working on post-mission software
+- Maybe, start working on the button trigger code.
+
+
+
 ========
 Week ending 03/01/2015
 ========

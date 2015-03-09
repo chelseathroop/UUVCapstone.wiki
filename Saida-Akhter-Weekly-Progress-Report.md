@@ -1,3 +1,19 @@
+Week ending 3/08/15
+===========
+###### **Completed Tasks:**
+
+1. Defined 11 pin as a output for Button
+2. Finished RTC_MCU coding
+
+
+###### **Tasks for Next Week:**
+
+1. Work with Phu for finishing Button Service
+2. Test RTC_MCU code
+3. Need information from Trevor to work coding for MUX 
+
+
+
 Week ending 3/01/15
 ===========
 ###### **Completed Tasks:**

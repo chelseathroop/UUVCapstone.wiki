@@ -9,6 +9,7 @@ Received mux board from OSH Park.
 ###### **Tasks for Next Week:**
 
 Build MUX board and test.  
+Order more uSD sockets.  
 
 Week ending 3/1/15
 ========

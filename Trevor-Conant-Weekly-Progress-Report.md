@@ -1,3 +1,15 @@
+Week ending 3/8/15
+========
+###### **Completed Tasks:** 
+
+Assembled RTC breakout board for Saida/Phu.  
+Worked on uSD board.  
+Received mux board from OSH Park.  
+
+###### **Tasks for Next Week:**
+
+Build MUX board and test.  
+
 Week ending 3/1/15
 ========
 ###### **Completed Tasks:** 

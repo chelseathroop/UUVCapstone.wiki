@@ -4,7 +4,7 @@ Week ending 03/15/2015
 -Stand-by : stayed focus on the final exams, worked out the plan for next week. 
 
 ###### **Tasks for next week:**
-- Finalize the circuit for MCU and RTC : confirm the output pins for button service and add transitors (BJT or MOSFET?) to the circuit.
+- Finalize the circuit for MCU and RTC : confirm the output pins for button service and add transitors (BJT or MOSFET?) as a on-off swtch  to the circuit.
 - Start working on the button service code.
 - post mission code continue
 

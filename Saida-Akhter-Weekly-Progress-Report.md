@@ -2,6 +2,14 @@ Week ending 3/08/15
 ===========
 ###### **Completed Tasks:**
 
+
+
+
+
+Week ending 3/08/15
+===========
+###### **Completed Tasks:**
+
 1. Defined 11 pin as a output for Button
 2. Finished RTC_MCU coding
 

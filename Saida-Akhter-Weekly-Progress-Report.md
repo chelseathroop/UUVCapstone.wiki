@@ -1,10 +1,17 @@
-Week ending 3/08/15
+Week ending 3/15/15
 ===========
 ###### **Completed Tasks:**
 
+1. Attended meeting.
+2. Finished the initialization of MCU Button Service Code.
+2. Organized for studying final exam.
 
+###### **Tasks for Next Week:**
 
-
+1. Will upload the MCU_RTC code in the GITHUB so that everybody can see the code.
+2. Upload the MCU BUTTON service .h file and Main.c file for PHU so that PHU can connect those button  with the MOSFET Switch and can write code for that.
+3. Need some kind of document from Trevor to write down code for Multiplexers.
+4. Beginning of April I have to work with PHU for testing the Code.
 
 Week ending 3/08/15
 ===========

@@ -1,3 +1,17 @@
+Week ending 03/22/2015
+========
+###### **Completed Tasks:**
+- Worked on the switch application for button service by using BJT and MOSFET devices. All of them have their own advantages and disadvantages such as : additional resistors for bias => power consumption & space, risk of implement bias mode...
+- Worked on the post mission software. 
+
+###### **Tasks for next week:**
+- Discuss and finalize the switch application for button service with the team.
+- Start working on the button service code: need main code and button service sequence to develop the detail algorithm for service button code.
+- post mission code continue. 
+- Discuss on the possibility to have one user interface for both of the pre-mission and post mission software 
+
+========
+
 Week ending 03/15/2015
 ========
 ###### **Completed Tasks:**

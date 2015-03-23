@@ -8,7 +8,7 @@ Week ending 03/22/2015
 - Discuss and finalize the switch application for button service with the team.
 - Start working on the button service code: need main code and button service sequence to develop the detail algorithm for service button code.
 - post mission code continue. 
-- Discuss on the possibility to have one user interface for both of the pre-mission and post mission software 
+- Discuss on the possibility to have one user's interface for both of the pre-mission and post mission software 
 
 ========
 

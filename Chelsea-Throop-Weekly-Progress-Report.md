@@ -1,3 +1,28 @@
+Week ending 3/22/15
+========
+###### **Completed Tasks:**
+- Worked on Python
+- Minimal completed work due to finals and vacation
+
+
+###### **Tasks for Next Week:**
+- Set up Trevor to test SD card portion of connector
+- Begin building second connector
+- Work on Python code for outputting text file
+- draft schematic for Saida to build pull down network for buttons
+
+Week ending 3/15/15
+========
+###### **Completed Tasks:**
+- Worked on Python
+- Minimal completed work due to studying for finals
+
+
+###### **Tasks for Next Week:**
+- Test SD card portion of connector with trevor
+- Begin building second connector
+- Work on Python code for outputting text file
+
 Week ending 3/8/15
 ========
 ###### **Completed Tasks:**

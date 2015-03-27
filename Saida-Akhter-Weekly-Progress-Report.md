@@ -2,6 +2,22 @@ Week ending 3/15/15
 ===========
 ###### **Completed Tasks:**
 
+1. Uploaded code but still need to do lots of review.
+2. Started working on Button Service code.
+3. Waiting for algorithm from Trevor to do the MUX code 
+
+###### **Tasks for Next Week:**
+
+1. Review the RTC code
+2. After receiving algorithm from Trevor will start to work on coding
+3. upload the MCU_BUTTON code for PHU
+4. Need help to test RTC code on the Bread Board
+
+
+Week ending 3/15/15
+===========
+###### **Completed Tasks:**
+
 1. Attended meeting.
 2. Finished the initialization of MCU Button Service Code.
 2. Organized for studying final exam.

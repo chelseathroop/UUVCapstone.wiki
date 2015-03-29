@@ -1,3 +1,15 @@
+Week ending 3/29/15
+========
+###### **Completed Tasks:**
+- Determined next step for complete schematic going to Trevor
+- Determined with Phu use of CMOS technology for switch for buttons
+- Coordinating meeting time for spring term
+- Continue work with python
+
+###### **Tasks for Next Week:**
+- Begin building second connector
+- acquire parts for prototyping button switches, prototyped with Saida
+
 Week ending 3/22/15
 ========
 ###### **Completed Tasks:**

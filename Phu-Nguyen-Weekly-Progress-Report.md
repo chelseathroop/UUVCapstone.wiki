@@ -5,6 +5,8 @@ Week ending 03/29/2015
 - Worked on the updated version of post mission software (Matlab), added some features such as: window type and window duration selection, dual channel
 - Began working on the button service code
 - Started translating the GUI from Matlab  to Python environment. 
+
+
 ######** Task for next week:**
 - Continue working on button service code
 - Continue working on environment translation 

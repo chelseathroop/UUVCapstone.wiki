@@ -9,6 +9,7 @@ Week ending 3/29/15
 ###### **Tasks for Next Week:**
 - Begin building second connector
 - acquire parts for prototyping button switches, prototyped with Saida
+- Work with Trevor on more complete schedule
 
 Week ending 3/22/15
 ========

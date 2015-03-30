@@ -2,6 +2,22 @@ Week ending 3/22/15
 ===========
 ###### **Completed Tasks:**
 
+1. Uploaded code after reviewing and many more changes.
+2. Defined Gpio pin for button and mentioned in my code where he has to attached his code or from where he can call so that Phu can start his button coding.
+
+###### **Tasks for Next Week:**
+
+1. Without button code and Mux code it is not possible to test my code
+2. In my code I clearly mentioned when Tascam will start recording, stop and some other works.
+3. I also clearly mentioned where mux code will be placed.
+
+
+
+
+Week ending 3/22/15
+===========
+###### **Completed Tasks:**
+
 1. Uploaded code but still need to do lots of review.
 2. Started working on Button Service code.
 3. Waiting for algorithm from Trevor to do the MUX code 

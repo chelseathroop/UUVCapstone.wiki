@@ -7,7 +7,7 @@ Week ending 03/29/2015
 - Started translating the GUI from Matlab  to Python environment. 
 
 
-######** Task for next week:**
+###### **Task for next week:**
 - Continue working on button service code
 - Continue working on environment translation 
 - Looking for possibility to test the button service code 

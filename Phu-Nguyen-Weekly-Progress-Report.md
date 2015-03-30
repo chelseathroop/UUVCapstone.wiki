@@ -1,3 +1,16 @@
+Week ending 03/29/2015
+========
+###### **Completed Tasks:**
+- Completed the  schematic for   MCU, RTC and Button Service integrated circuit.
+- Worked on the updated version of post mission software (Matlab), added some features such as: window type and window duration selection, dual channel
+- Began working on the button service code
+- Started translating the GUI from Matlab  to Python environment. 
+######** Task for next week:**
+- Continue working on button service code
+- Continue working on environment translation 
+- Looking for possibility to test the button service code 
+
+========
 Week ending 03/22/2015
 ========
 ###### **Completed Tasks:**

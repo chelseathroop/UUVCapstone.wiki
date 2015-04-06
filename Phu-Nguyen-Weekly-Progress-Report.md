@@ -5,6 +5,8 @@ Week ending 04/05/2015
 - Worked with Saida on how to keep track the current time, record interval.
 - Updated new revision of integrated circuit, passed to Trevor for further implementation. 
 - Started working on input the text file to MCU block.
+
+=======
 ###### ** Tasks for next week:**
 - Test the button service and mux code with LED circuit and TASCAM
 - Work on the text file input code

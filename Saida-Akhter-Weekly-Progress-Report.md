@@ -8,7 +8,9 @@ Week ending 4/05/15
 4. Wrote a code for reading a file and tested.
 5. Hand over all the code to PHU. From now on PHU will take care.
 6. Explained Chelsea RTC_MCU code
-7> Showed PHU where he will add his code. But now he will integrate the whole code.
+7. Showed PHU where he will add his code. But now he will integrate the whole code.
+
+
 ###### **Tasks for Next Week:**
 1. Will test RTC_MCU code.
 2. Work with Chelsea for button service part

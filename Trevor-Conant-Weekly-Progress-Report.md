@@ -1,3 +1,21 @@
+Update for period of 3/8/15 to 4/5/15
+========  
+
+Sorry for the lack of recent WPRs, was inundated with projects and work outside of school during finals and spring break.  
+
+###### **Completed Tasks:** 
+
+Attempted 2nd uSD MUX board build using reflow oven, vs hot air method.  Result is much cleaner and all connections soldered correctly without damaging components.  
+Assembled MUX board with tascam for testing next week.  
+
+###### **Ongoing tasks for next week and beyond:**
+
+Test uSD mux with tascam and manual switching for card select.  
+Integrated system schematics and begin final PCB layout.  
+Determine if additional parts will be needed for testing.  
+Compile list of parts needed for final PCB.  
+Probably some other stuff I'm forgetting at the moment. 
+
 Week ending 3/8/15
 ========
 ###### **Completed Tasks:** 

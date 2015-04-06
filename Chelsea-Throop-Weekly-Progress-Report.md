@@ -1,3 +1,15 @@
+Week ending 4/5/15
+========
+###### **Completed Tasks:**
+- Determined next steps working with Phu on software and button programming
+- Completed second connector
+
+###### **Tasks for Next Week:**
+- Acquire cos switches for prototyping
+- complete and test switching hardware
+- work with Phu on Main software
+- Continue work with python
+
 Week ending 3/29/15
 ========
 ###### **Completed Tasks:**

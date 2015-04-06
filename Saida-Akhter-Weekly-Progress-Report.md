@@ -1,15 +1,34 @@
+Week ending 4/05/15
+===========
+###### **Completed Tasks:**
+
+1. Finished and revised RTC_MCU code, MUX code And basic button service code.
+2. Uploaded current version of RTC_MCU code.
+3. Uploaded Sample test file by using PERL script.
+4. Wrote a code for reading a file and tested.
+5. Hand over all the code to PHU. From now on PHU will take care.
+6. Explained Chelsea RTC_MCU code
+7> Showed PHU where he will add his code. But now he will integrate the whole code.
+###### **Tasks for Next Week:**
+1. Will test RTC_MCU code.
+2. Work with Chelsea for button service part
+3. Work with phu.
+  
+
+
+
 Week ending 3/29/15
 ===========
 ###### **Completed Tasks:**
 
 1. Uploaded code after reviewing and many more changes.
-2. Defined Gpio pin for button and mentioned in my code where he has to attached his code or from where he can call so that Phu can start his button coding.
+2. Defined Gpio pin for button and mentioned in my code where Phu has to attached his code or from where he can call so that he can add his button coding.
 
 ###### **Tasks for Next Week:**
 
-1. Without button code and Mux code it is not possible to test my code
+1. Without button code it is not possible to test my code. I just added LED in the button part for testing code.
 2. In my code I clearly mentioned when Tascam will start recording, stop and some other works.
-3. I also clearly mentioned where mux code will be placed.
+3. I also clearly mentioned where mux code will be placed. I wrote that code and added that code in the MUX section.
 
 
 

@@ -1,3 +1,16 @@
+Week ending 04/05/2015
+========
+###### **Completed Tasks:**
+- Worked on the button service and Mux switching code, completed the code but not tested yet.
+- Worked with Saida on how to keep track the current time, record interval.
+- Updated new revision of integrated circuit, passed to Trevor for further implementation. 
+- Started working on input the text file to MCU block.
+###### ** Tasks for next week:**
+- Test the button service and mux code with LED circuit and TASCAM
+- Work on the text file input code
+- work on system integration (software)
+- Keep working on transferring the post-mission from Matlab to Python 
+
 Week ending 03/29/2015
 ========
 ###### **Completed Tasks:**

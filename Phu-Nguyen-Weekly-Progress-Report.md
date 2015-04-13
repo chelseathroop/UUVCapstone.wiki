@@ -13,6 +13,8 @@ Week ending 04/12/2015
 - Complete the final integrated circuit diagram upon receipt the feedback on clarification, pass to Trevor for generating the PCB. 
 - Work on code for the option to get the data from pre-mission to MCU through USB-serial interface.
 - work  on software integration 
+
+
 #######** Need confirmation on : **
 - interface for passing user's specified schedule and sample rate to MCU
 - power supply

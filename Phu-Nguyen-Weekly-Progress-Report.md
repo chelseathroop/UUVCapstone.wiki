@@ -14,11 +14,11 @@ Week ending 04/12/2015
 - Work on code for the option to get the data from pre-mission to MCU through USB-serial interface.
 - work  on software integration 
 
-
 ######** Need confirmation on : **
 - interface for passing user's specified schedule and sample rate to MCU
 - power supply
-- the test from RTC interrupt and MUX control.      
+- the test from RTC interrupt and MUX control.  
+    
 ========
 Week ending 04/05/2015
 ========

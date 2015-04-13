@@ -15,7 +15,7 @@ Week ending 04/12/2015
 - work  on software integration 
 
 
-#######** Need confirmation on : **
+######** Need confirmation on : **
 - interface for passing user's specified schedule and sample rate to MCU
 - power supply
 - the test from RTC interrupt and MUX control.      

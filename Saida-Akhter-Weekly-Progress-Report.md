@@ -2,6 +2,22 @@ Week ending 4/05/15
 ===========
 ###### **Completed Tasks:**
 
+1. Checked wiring for RTC and MCU interrupt and corrected wire for interrupt INT0.
+2. Tested only with Alarm by using timer in the MCU. 
+3. Generated highly simplify code and reviewed several times. Compiled very nicely.
+4. File calculation, loop everything mentioned in the code now Phu can take whatever part needed for full integration.
+
+ 
+###### **Tasks for Next Week:**
+
+1. Need to check RTC chip before testing.
+2. Phu need to test again before integration.
+
+
+Week ending 4/05/15
+===========
+###### **Completed Tasks:**
+
 1. Finished and revised RTC_MCU code, MUX code And basic button service code.
 2. Uploaded current version of RTC_MCU code.
 3. Uploaded Sample test file by using PERL script.

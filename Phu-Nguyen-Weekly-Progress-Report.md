@@ -6,7 +6,7 @@ Week ending 04/12/2015
 - Worked with Chelsea to test the button services code with Tascam (not using physical switched): passed with good result.
 - Worked on the final circuit integration diagram : not completed yet, pending for clarification.
 - Worked on the code to read the data specified by user and pass the parameters to the conditional loop for selecting the sample rate, tested on the circuit with LED: passed.
-- Worked on the data format and information needed from pre-mission software (the sample posted on GitHub)
+- Worked on the data format and information needed from pre-mission software (the sample file named data_format.txt posted on GitHub under Software folder )
 - Rewired the circuit of RTC and MCU interface and passed to Saida for testing.
 
 #####** Tasks for next week:**

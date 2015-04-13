@@ -3,10 +3,10 @@ Week ending 04/12/2015
 ###### **Completed Tasks:**
 - Completed code for button services and successfully tested on breadboard with LED circuit (using CMOS as switches) 
 - Figured out the solution for switches : not using physical switches but the tri-state properties of MCU GPIO, developed the code for this solution and successfully tested on breadboard with LED circuit. 
-- Tested the button services code with Tascam (not using physical switched): passed with good result.
+- Worked with Chelsea to test the button services code with Tascam (not using physical switched): passed with good result.
 - Worked on the final circuit integration diagram : not completed yet, pending for clarification.
 - Worked on the code to read the data specified by user and pass the parameters to the conditional loop for selecting the sample rate, tested on the circuit with LED: passed.
-- Rewired the circuit of RTC and MCU interface for testing.
+- Rewired the circuit of RTC and MCU interface and passed to Saida for testing.
 
 #####** Tasks for next week:**
 

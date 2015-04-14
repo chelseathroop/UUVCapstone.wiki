@@ -1,3 +1,16 @@
+Week ending 4/12/15
+========
+###### **Completed Tasks:**
+- Received CMOS switches and determined use for power button
+- Tested and debugged button network with Phu
+- Discussed output file format and use of USB for premission software
+
+
+###### **Tasks for Next Week:**
+- Finish soldering SD card portion of second connector
+- continue work with pre mission software
+- Finalize button mapping and sequence with Phu
+
 Week ending 4/5/15
 ========
 ###### **Completed Tasks:**

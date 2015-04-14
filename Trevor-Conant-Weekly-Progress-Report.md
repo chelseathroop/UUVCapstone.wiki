@@ -1,3 +1,19 @@
+Week ending 4/13/15
+========
+###### **Completed Tasks:** 
+
+Testing MUX--didn't work and fried MUX while troubleshooting.  
+Designed new MUX breakout board and uSD breakoutboard, identified and corrected issue in schematic, slightly changed pin connections between MUX and socket to make prototyping easier.  
+Built MUX breakout board.  
+
+###### **Tasks for Next Week:**
+
+Finish uSD breakout boards(already started on).  
+Assemble components on breadboard and test.  
+If test successful, move on to other tasks.  
+
+
+
 Update for period of 3/8/15 to 4/5/15
 ========  
 

@@ -1,3 +1,18 @@
+Week ending 4/19/15
+===========
+###### **Completed Tasks:**
+
+1. Borrowed circuit board from Phu because my SPI bus damaged and I had no external crystal clock for testing RTC and MCU code.
+2. Generated a code for interrupt every minute and tested on the board and worked perfectly fine. 
+3. Demoed in front of PHU tonight. RTC and MCU is working perfectly fine.
+
+
+###### **Tasks for Next Week:**
+
+1. Work with PHU for RTC and MCU part.
+
+
+
 Week ending 4/12/15
 ===========
 ###### **Completed Tasks:**

@@ -1,3 +1,16 @@
+Week ending 4/19/15
+========
+###### **Completed Tasks:**
+- Debugged SD card plugged
+- Resoldered new connector for card
+- Worked on premission software 
+
+
+###### **Tasks for Next Week:**
+- Change second connector soldering
+- continue work with pre mission software
+- Finalize button mapping and sequence with Phu
+
 Week ending 4/12/15
 ========
 ###### **Completed Tasks:**

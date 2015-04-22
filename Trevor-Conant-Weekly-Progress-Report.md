@@ -1,4 +1,18 @@
-Week ending 4/13/15
+Week ending 4/19/15
+========
+###### **Completed Tasks:** 
+
+Finalized parts order and submitted for ordering Monday afternoon(4/20).  
+Finished uSD breakout board but only able to get 1 assembled(waiting on parts for rest).  
+Troubleshooting connectivity problems between tascam and mux/usd cards--Chelsea helped figure this out and got uSD breakout of tascam functional.  
+
+###### **Tasks for Next Week:**
+
+Test mux with tascam(waiting on parts).  
+Attempt to disassemble old board to salvage uSD sockets to use while waiting for parts.  
+
+
+Week ending 4/12/15
 ========
 ###### **Completed Tasks:** 
 

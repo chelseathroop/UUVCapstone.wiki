@@ -2,6 +2,23 @@ Week ending 4/19/15
 ========
 ###### **Completed Tasks:** 
 
+Found connection issue when setting up mux to test, repaired them and began testing mux.  
+Tascam still will not communicate with uSD card through mux.  Checked connections, then added caps between Vdd and GND, added pull-up resistors on CMD and DAT lines, with no effect on results. Tascam loads screen for a few seconds before saying 'Invalid Card'.  
+Followed up on parts order to find it had gotten lost in junkmail, parts should be here by Wednesday or Thursday.  
+Briefly reviewed Saida's code and test fixture, lack of debugging ability in Atmel Studio seems to be a serious issue.  
+
+###### **Tasks for Next Week:**
+
+Testing MUX.  
+Work on final schematic and board layout.  
+Help Phu in some way if possible, maybe contact Andrew Greenberg for suggestions working with Atmel Studio?  
+
+
+
+Week ending 4/19/15
+========
+###### **Completed Tasks:** 
+
 Finalized parts order and submitted for ordering Monday afternoon(4/20).  
 Finished uSD breakout board but only able to get 1 assembled(waiting on parts for rest).  
 Troubleshooting connectivity problems between tascam and mux/usd cards--Chelsea helped figure this out and got uSD breakout of tascam functional.  

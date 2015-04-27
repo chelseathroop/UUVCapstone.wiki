@@ -1,3 +1,16 @@
+Week ending 04/26/2015
+========
+###### **Completed Tasks:**
+- Tested the code for Power button with Tascam. The code was able to turn on and off the power for Tascam
+- Completed several tests for RTC code. No consistent result
+- Test full sequence for service buttons. The whole sequence did not go though. there was an issue with first Menu button press. There are some ideas to fix this, will discuss with Chelsea for testing with Tascam
+- Worked on the code to test the I2C interface. 
+
+######**Tasks for next week:**
+- test the button service sequence.
+- test the i2c interface and response from RTC  
+
+
 Week ending 04/19/2015
 ========
 ###### **Completed Tasks:**

@@ -1,3 +1,15 @@
+Week ending 4/26/15
+========
+###### **Completed Tasks:**
+- Worked with button service, continuing to debug issues
+- Made progress with pre mission software
+
+
+###### **Tasks for Next Week:**
+- Possibly work with Trevor on mux debugging 
+- Continue work with software and button service
+- offer assistance to Phu if necessary
+
 Week ending 4/19/15
 ========
 ###### **Completed Tasks:**

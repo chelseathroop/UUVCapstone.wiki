@@ -1,3 +1,22 @@
+Week ending 4/26/15
+===========
+
+###### **Completed Tasks:**
+
+
+1. Find out if we moved the wire connecting interrupt pin between RTC and MCU and the LED flickers  (which was supposed to lit only when an interrupt occurs) – I thought about it and it seemed obvious that it should disturb the LED that would indicate interrupt. Because MCU gets an interrupt only when RTC drives that pin to low causing a falling edge in that pin through this wire. By moving the wire manually we are causing disturbance in that interrupt input pin to mcu – and our movement of the wire may make it loose/tighten and cause the mcu see a rise-to-fall in its interrupt input signal and react as if it was an interrupt and turn ON/OFF the LED.   So, this is not a sign of anything being wrong. 
+
+2. Phu gave me his board for testing the code for RTC and MCU again but he dropped the board after removing all the connections from Arduino board. He did not give me the working board. I am trying to get all the connections back but so far failed.
+
+3. I asked Phu to make the connections and run the code and get it to the point as it was behaving before and then address other issues he was raising.
+
+
+###### **Tasks for Next Week:**
+
+1. Continue work with PHU.
+2. will test the code work at different corners and address all issues the Phu was raising. 
+
+
 Week ending 4/19/15
 ===========
 ###### **Completed Tasks:**

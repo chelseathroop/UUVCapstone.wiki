@@ -1,3 +1,16 @@
+Week ending 5/3/15
+========
+###### **Completed Tasks:**
+- Completed working TASCAM button sequence for changing sample rate
+- Made progress with pre mission software
+- Did some testing work with Trevor
+
+
+###### **Tasks for Next Week:**
+- Continue work/finishing pre mission software
+- Continue work with software and button service
+- offer assistance to Phu if necessary
+
 Week ending 4/26/15
 ========
 ###### **Completed Tasks:**

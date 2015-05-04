@@ -1,3 +1,16 @@
+Week ending 05/03/2015
+========
+###### **Completed Tasks:**
+- Wrote the code for MCU and RTC interface via I2C and tested. Passed
+- Fixed the button service issue by putting appropriate AC ground cap for CMOS switch and adjusting the time delay in coding. Tested full sequence of button service. Passed
+
+######**Tasks for next week:**
+- Work on the MCU-RTC coding: alarm, interrupt, sleep, wake-up. 
+- Once the MCU-RTC coding completed and passed the test, start software integration, work with Chelsea for final content of output file from Pre-mission.
+- Finalize the integrated circuit for the system upon MUX circuitry completed.
+    
+
+
 Week ending 04/26/2015
 ========
 ###### **Completed Tasks:**

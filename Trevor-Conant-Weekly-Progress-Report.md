@@ -2,6 +2,28 @@ Week ending 4/26/15
 ========
 ###### **Completed Tasks:** 
 
+Testing MUX, still not working.  
+
+Discovered issue with something pulling VDD to uSD card too low, possibly issue with board construction.  
+
+MUX very weakly passes waveforms from input to output, but wave form lacks sufficient amplitude and also doesn't go fully 'LOW'. May require pull-up resistors on bus between MUX and uSD card.  
+
+Found in schematic that pull-up resistors would pull up to VDD input, when datasheet specifies them pull up to VDDi output for specific output. Eric also mentioned this is important if they are used.  
+
+Discussed issues with Eric and gave one MUX to possibly test on his own.  
+
+Created updated MUX breakout board layout with uSD cards, pullup resistors and decoupling caps all on same breakout board--wasn't able to find time to fabricate when EPL was open over the weekend.  
+
+###### **Tasks for Next Week:**
+
+Build new MUX/uSD board and test.  
+
+Make it work.  
+
+Week ending 4/26/15
+========
+###### **Completed Tasks:** 
+
 Found connection issue when setting up mux to test, repaired them and began testing mux.  
 Tascam still will not communicate with uSD card through mux.  Checked connections, then added caps between Vdd and GND, added pull-up resistors on CMD and DAT lines, with no effect on results. Tascam loads screen for a few seconds before saying 'Invalid Card'.  
 Followed up on parts order to find it had gotten lost in junkmail, parts should be here by Wednesday or Thursday.  
@@ -11,7 +33,6 @@ Briefly reviewed Saida's code and test fixture, lack of debugging ability in Atm
 
 Testing MUX.  
 Work on final schematic and board layout.  
-Help Phu in some way if possible, maybe contact Andrew Greenberg for suggestions working with Atmel Studio?  
 
 
 

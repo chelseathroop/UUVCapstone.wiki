@@ -4,8 +4,8 @@ Week ending 5/03/15
 ###### **Completed Tasks:**
 
 1. Explained Phu how I2C worked and why I2C needed ( because Phu suggested me to do RTC MCU code without I2C). How to add multiple files in the Atmel Studio. How to add I2C.h in the main.c file.
-2. Explained Phu how rtc control register work and needed, how alarm register work and set, How to initialize RTC. Global Interrupt, sleep function and also why BCD conversion needed for RTC Registers.
-3. Created 3 different way RTC code(every minute interrupt, user provided minute interrupt and interrupt for minute and sleep) and provided to Phu.
+2. Explained Phu how rtc control register work and needed, how alarm register work and set, How to initialize RTC. Global Interrupt set, sleep function and also why BCD conversion needed for RTC Registers.
+3. Created 3 different way RTC code(every minute interrupt for wake up and sleep, user provided minute interrupt for wake up and for sleep) and provided to Phu.
 4. Explained all version of code to PHU and also explain how while loop is working inside the code and why it is used so that he can use this code for integration and move around.
 5. All version of RTC MCU code tested and passed. Phu saw that.
 6. Tried to work with Phu for integration but he did not give me a chance to work with him.

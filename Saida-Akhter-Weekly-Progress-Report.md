@@ -47,7 +47,7 @@ Week ending 4/19/15
 
 ###### **Tasks for Next Week:**
 
-1. Work with PHU for RTC and MCU part.
+1. Work with PHU for RTC and MCU part for integration.
 
 
 

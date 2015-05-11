@@ -1,3 +1,17 @@
+Week ending 05/10/2015
+========
+###### **Completed Tasks:**
+- Worked on the coding and testing the script for alarm interrupt and sleep mode. Tested and passed.  
+- Worked on the circuit diagram- finalizing the design based on the test: completed the design , need to lay out it   
+
+######**Tasks for next week:**
+- Software integration and test. Priority: sleep-wake mode and Tascam button service integration.
+- Test :  Mux selection, Tascam button service and record.
+- Complete the circuit layout. ( target: delivery by Tuesday night)
+- Work on back up battery procedure for RTC.
+- Troubleshoot any issues occurring during the tests (hopefully not)    
+    
+
 Week ending 05/03/2015
 ========
 ###### **Completed Tasks:**

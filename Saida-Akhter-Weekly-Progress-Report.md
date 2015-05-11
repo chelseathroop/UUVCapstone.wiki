@@ -1,3 +1,21 @@
+Week ending 5/10/15
+=============
+
+###### **Completed Tasks:**
+
+1. Added more stuff to the test plan.
+2. Revised and corrected some part.
+
+
+
+###### **Tasks for Next Week:**
+
+1. How many bits are coming from the Tascam for MUX find out this info from group.
+2. Find Tascam datasheet and related more info.
+3. Finalize the Test plan.
+
+
+
 Week ending 5/03/15
 =============
 

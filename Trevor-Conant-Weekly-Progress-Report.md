@@ -1,4 +1,19 @@
-Week ending 4/26/15
+Week ending 5/10/15
+========
+###### **Completed Tasks:** 
+
+Troubleshooting MUX.  
+Updated MUX breakout board(reconnected thermal pad to ground) and produced one in EPL. 
+Got MUX to pass signals but discovered issues with VDDC1/2 and CLK.  
+Assembled new uSD/MUX board and connected to tascam(on 5/11), had issues at first then discovered VDDC1 and VDDC2 were intended as inputs for referencing the supply voltage of the memory device connected to Tascam. Connected these to VDD since both host and slave devices operate at 3V.  MUX now works perfectly fine.  
+Tested /OE and S functions of MUX, both work.  
+
+###### **Tasks for Next Week:**
+
+Integration testing of MUX with MCU and Tascam.  
+Develop final board layout and produce.  
+
+Week ending 5/3/15
 ========
 ###### **Completed Tasks:** 
 

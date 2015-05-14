@@ -1,3 +1,14 @@
+Week ending 5/10/15
+========
+###### **Completed Tasks:**
+- Did some testing work with Trevor
+- Completed Pre mission software/ worked on packaging application
+
+
+###### **Tasks for Next Week:**
+- Test integration with phu and trevor
+- integrate application software with Phu
+
 Week ending 5/3/15
 ========
 ###### **Completed Tasks:**

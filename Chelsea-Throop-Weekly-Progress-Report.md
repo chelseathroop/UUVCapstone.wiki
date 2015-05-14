@@ -1,3 +1,14 @@
+Week ending 5/17/15
+========
+###### **Completed Tasks:**
+- Completed package of pre mission application added error checking and SD card count
+- Worked with Trevor and Phu and integrate mux and button driver for fully automated recording session
+
+
+###### **Tasks for Next Week:**
+- Work on Poster/ documentation
+- integrate application software with Phu
+
 Week ending 5/10/15
 ========
 ###### **Completed Tasks:**

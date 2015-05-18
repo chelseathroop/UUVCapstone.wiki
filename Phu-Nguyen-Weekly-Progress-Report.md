@@ -1,4 +1,4 @@
-Week ending 05/10/2015
+Week ending 05/17/2015
 ========
 ###### **Completed Tasks:**
 - Worked with Chelsea and Trevor to debug and test the MUX -TASCAM-MCU interface. Recorded some data to miniSD cards. 

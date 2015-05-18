@@ -1,6 +1,18 @@
 Week ending 05/10/2015
 ========
 ###### **Completed Tasks:**
+- Worked with Chelsea and Trevor to debug and test the MUX -TASCAM-MCU interface. Recorded some data to miniSD cards. 
+- Coded and tested integrated sequence including the Interrupt as per sleep-Wake schedule, Tascam service buttons, SD card selection and data recording. Could not save data to SD card as Tascam gave the error message  " No card found".
+- Completed the circuitry diagram for RTC, MCU, Button service interface. 
+
+######**Tasks for next week:** 
+- Keep working on the testing and debugging the code 
+- Complete the integrated software and test on the final prototype 
+  
+ 
+Week ending 05/10/2015
+========
+###### **Completed Tasks:**
 - Worked on the coding and testing the script for alarm interrupt and sleep mode. Tested and passed.  
 - Worked on the circuit diagram- finalizing the design based on the test: completed the design , need to lay out it   
 

@@ -1,3 +1,19 @@
+Week ending 5/17/15
+========
+###### **Completed Tasks:** 
+
+Worked with Phu and Chelsea to integrate tascam with mux and MCU.  
+Entire setup can now operate autonomously, tested.  
+Finished final schematic.  
+Started board layout -- possible issues doing this with free version of eagle due to limited board size(80mm x 100mm). I think I can get all the components to fit on this board with traces, but if not will need to purchase upgraded version of eagle, or find a computer that already has this to finish.  
+
+###### **Tasks for Next Week:**
+
+Order parts for final board(mostly passive SMD components and mux).  
+Finish board layout.  
+Fabricate final board.  
+
+
 Week ending 5/10/15
 ========
 ###### **Completed Tasks:** 

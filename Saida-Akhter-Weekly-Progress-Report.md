@@ -3,7 +3,7 @@ Week ending 5/17/15
 
 ###### **Completed Tasks:**
 
-Sorry I could not get a chance to update my WPR. Because I had a plan to go to Bangladesh to bring my father for that I had to prepare all the necessary paper works. But plan changed.
+Sorry I could not get a chance to update my WPR on time. Because I had a plan to go to Bangladesh to bring my father for the treatment for that I had to prepare all the necessary paper works. But plan changed.
 
 1. Sent test plan to Eric for feedback via email cc Dr. Siderius.
 2. Reviewed all the sections of the test plan.
@@ -13,6 +13,7 @@ Sorry I could not get a chance to update my WPR. Because I had a plan to go to B
 1. Waiting for final Schematic
 2. Waiting for final output
 3. Finalize the Test plan
+4. post on the github for everybody
 
 
 

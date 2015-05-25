@@ -1,3 +1,15 @@
+Week ending 05/24/2015
+========
+###### **Completed Tasks:**
+- Worked on the final code for integrated system
+- Worked on the system integration and tested.
+
+######**Tasks for next week:** 
+- Keep testing the system
+- Implement the test on the final prototype
+
+
+
 Week ending 05/17/2015
 ========
 ###### **Completed Tasks:**

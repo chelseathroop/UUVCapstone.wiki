@@ -1,6 +1,18 @@
 Week ending 5/17/15
 ========
 ###### **Completed Tasks:**
+- Poster rough draft
+- Fix issues with wire pop off
+- Plated and printed final board layout
+
+
+###### **Tasks for Next Week:**
+- Stress relief for wiring
+- populate final board
+
+Week ending 5/17/15
+========
+###### **Completed Tasks:**
 - Completed package of pre mission application added error checking and SD card count
 - Worked with Trevor and Phu and integrate mux and button driver for fully automated recording session
 

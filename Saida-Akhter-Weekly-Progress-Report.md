@@ -1,3 +1,17 @@
+
+Week ending 5/25/15
+=============
+
+###### **Completed Tasks:**
+
+1. Test if the entire system – worked correctly and recording happened as scheduled
+2. Write a test code that will read the schedule that was used by TASCAM for recording. The code will run and cause a audio beep and at that point the recorded file will start play. By the time the next beep happens the audio file should end playing. One minute interval will be allowed to load the next recorded audio file and at the next beep from the test code the audio file should be played. It will continnue till all the recorded intervals are tested.
+
+###### **Tasks for Next Week:**
+
+1. Collect feedback from the group and if necessary add or change in the test plan.
+2. Post on the Github.
+
 Week ending 5/17/15
 =============
 

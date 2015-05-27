@@ -1,3 +1,17 @@
+Week ending 5/24/15
+========
+###### **Completed Tasks:** 
+
+Order parts for final board.  
+Finished board layout, sent to OSH Park--expected to ship by friday, hopefully have monday.  
+Put final board gerber files on github for Chelsea and Phu to route on monday.  
+
+###### **Tasks for Next Week:**
+
+Touch up boards, make solder mask and populate.  
+Possibly test if everyone else is ready.  
+
+
 Week ending 5/17/15
 ========
 ###### **Completed Tasks:** 

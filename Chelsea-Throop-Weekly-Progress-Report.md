@@ -1,4 +1,17 @@
-Week ending 5/17/15
+Week ending 5/31/15
+========
+###### **Completed Tasks:**
+- Work on Poster
+- Populated final board
+- Began final testing with Phu
+
+
+###### **Tasks for Next Week:**
+- Complete testing of final board
+- Poster session
+- Final paper draft
+
+Week ending 5/24/15
 ========
 ###### **Completed Tasks:**
 - Poster rough draft

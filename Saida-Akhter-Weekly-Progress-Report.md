@@ -1,3 +1,18 @@
+Week ending 5/25/15
+=============
+
+###### **Completed Tasks:**
+
+1. Completed Test code and tested test code for the system.
+2. Worked on Background and Concept sections for the Poster
+3. Went lab to work with Chelsea and Phu for troubleshooting
+
+
+###### **Tasks for Next Week:**
+
+1. Testing the system with the test code
+2. Work with Phu and Trevor for troubleshooting if they want
+
 
 Week ending 5/25/15
 =============

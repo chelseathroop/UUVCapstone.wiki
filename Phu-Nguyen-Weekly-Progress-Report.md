@@ -1,3 +1,13 @@
+Week ending 05/31/2015
+========
+###### **Completed Tasks:**
+- Worked on creating different pieces of code to test the prototype
+- Worked with Chelsea for debugging and testing and troubleshooting  the system integration.
+
+###### **Tasks for next week:**
+
+- Complete system integration, get ready for Poster day   
+
 Week ending 05/24/2015
 ========
 ###### **Completed Tasks:**

@@ -1,3 +1,21 @@
+Progress from 5/24/15 to 6/5/2015
+========
+###### **Completed Tasks:** 
+
+Digi-key parts recieved.  
+OSH Park boards recieved. 
+Assisted Chelsea with board population.  
+Troubleshooting OSH Park boards and discovered unrouted trace for GND traces to MCU, which also afflicted GND for some other components on board(mainly decoupling caps for MCU and CMOS).  
+Soldered jumper wires to solve ground issues and replaced decoupling caps.  
+ 
+###### **Remaining tasks:**
+
+Testing of final boards.  
+Work on final project report.  
+Work on final project presentation. 
+Design and build mounting system for tascam and final board within science bay of glider.  
+
+
 Week ending 5/24/15
 ========
 ###### **Completed Tasks:** 

@@ -1,3 +1,18 @@
+Week ending 06/07/2015
+========
+###### **Completed Tasks:**
+
+- Completed the final test for prototype that is presented on Poster day
+- Worked on testing and troubleshooting the new circuit board populated on the Oshpark PCB
+- Ran the final tests on the Oshpark board
+
+######**Tasks for next week:** 
+
+- Completed final test for Oshpark board
+- Work on the project documentation (the assigned parts)
+- Present to sponsor the final result of project
+
+
 Week ending 05/31/2015
 ========
 ###### **Completed Tasks:**

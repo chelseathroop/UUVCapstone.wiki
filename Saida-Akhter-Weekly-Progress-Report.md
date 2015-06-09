@@ -1,3 +1,17 @@
+Week ending 6/07/15
+=============
+
+###### **Completed Tasks:**
+1. Completed power point presentation slides for presentation.
+2. Reviewed final written report rough draft
+
+
+###### **Tasks for Next Week:**
+1. Prepare for the presentation in front of the sponsor
+2. testing the system with the test code.
+
+
+
 Week ending 5/31/15
 =============
 
